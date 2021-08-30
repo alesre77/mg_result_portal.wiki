@@ -6,4 +6,6 @@ Popis funkčnosti ČMGS Online Portál
 * Detail hráče
 * Přehled turnajů
 * Detail turnaje
+* Detail hráče v turnaji
+* Žebříčky
 
