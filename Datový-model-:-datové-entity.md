@@ -1,4 +1,4 @@
-# Popis datového modelu
+Datový model - uživatelská data zadávána přes aplikaci,
 
 ## PLAYER
 Popis: entita pro evidenci celkové databáze hráčů. 
