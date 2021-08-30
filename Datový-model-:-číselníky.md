@@ -1,5 +1,13 @@
 Popis datových struktur číselníků - dat které budou upravovány pouze přímým zásahem do dat tabulek, nebude dělán GUI.
 
+## C_ROLE
+Popis: číselník rolí uživatelů
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ROLE       | STRING(5)        | Y        | kod aplikační role, primární klíč, unikátní záznam|
+|ROLE_NAME  | STRING(30)       | Y        | název role|
+***
+
 ## C_REGION
 Popis: číselník oblastí/zemí
 |Attribute     | Datatype      | Mandatory|Description                                     |
