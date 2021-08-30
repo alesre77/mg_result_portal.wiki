@@ -1,7 +1,7 @@
 Datový model - uživatelská data zadávána přes aplikaci,
 
 ## PLAYER
-Popis: entita pro evidenci celkové databáze hráčů. 
+Popis: evidence celkové databáze hráčů. 
 
 |Attribute     | Datatype      | Mandatory|Description                                     |
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
@@ -14,3 +14,18 @@ Popis: entita pro evidenci celkové databáze hráčů.
 |CLUB|NUMBER|Y|Mateřský klub hráče, reference do číselníku C_CLUB, FK_01_PLAYER|
 |CLUB_HOST|NUMBER|N|Klub hostování, reference do číselníku C_CLUB, FK_02_PLAYER|
 |ACTIVE_REG|STRING(1)|Y|Příznak Y/N, zda má hráč zaplacenou registraci ČMGS a je následně počítán do bodování turnaje apod.|
+
+***
+
+## USER
+Popis: evidence uživatelů systému 
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ID            | NUMBER        | Y        | primární klíč, unikátní identifikátor záznamu|
+|USERNAME      | STRING(30)    | Y        | uživatelské jméno|
+|PWD           | STRING(255)   | Y        | heslo, hashované|
+|ROLE          | STRING(5)     | Y        | uživatelská role|
+|LAST_NAME| STRING(50)|Y| Příjmení uživatele|
+|FIRST_NAME| STRING(50)|Y| Křestní uživatele|
+|PLAYER_ID| NUMBER|N| Vazba na registrovaného hráče|
+
