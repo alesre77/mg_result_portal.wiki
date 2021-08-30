@@ -1,0 +1,1 @@
+Zobrazení přehledu hráčů
