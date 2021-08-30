@@ -1,1 +1,1 @@
-Zobrazení přehledu hráčů
+Zobrazení přehledu hráčů, pouze české hráče s platným registračním číslem, tedy REG_STATE=CZ
