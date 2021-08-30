@@ -1,0 +1,16 @@
+# Popis datového modelu
+
+## PLAYER
+Popis: entita pro evidenci celkové databáze hráčů. 
+
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ID            | NUMBER        | Y        | primární klíč, unikátní identifikátor záznamu, doplňuje se automaticky ze sequence SEQ_PLAYER|
+|REG_NR        | NUMBER        | Y        | registrační číslo, unikátní v kombinaci s REG_STATE - UK_01_PLAYER 
+|REG_STATE     | STRING(5)     | Y        | stát registrace, defaultně CZ, pro "registraci" cizinců možnost D/A/PL/SK atd. Společný unikátní klíč UK_01_PLAYER|
+|LAST_NAME| STRING(50)|Y| Příjmení hráče|
+|FIRST_NAME| STRING(50)|Y| Křestní jméno|
+|BIRTH_DATE|DATE|N|Datum narození, neveřejná informace, používá se pro procesy na pozadí k určení aktuální kategorie|
+|CLUB|NUMBER|Y|Mateřský klub hráče, reference do číselníku C_CLUB, FK_01_PLAYER|
+|CLUB_HOST|NUMBER|N|Klub hostování, reference do číselníku C_CLUB, FK_02_PLAYER|
+|ACTIVE_REG|STRING(1)|Y|Příznak Y/N, zda má hráč zaplacenou registraci ČMGS a je následně počítán do bodování turnaje apod.|
