@@ -14,6 +14,7 @@ Popis: evidence celkové databáze hráčů.
 |CLUB|NUMBER|Y|Mateřský klub hráče, reference do číselníku C_CLUB, FK_01_PLAYER|
 |CLUB_HOST|NUMBER|N|Klub hostování, reference do číselníku C_CLUB, FK_02_PLAYER|
 |ACTIVE_REG|STRING(1)|Y|Příznak Y/N, zda má hráč zaplacenou registraci ČMGS a je následně počítán do bodování turnaje apod.|
+|VT|STRING(1)|N|Výkonnostní třída platná pro aktuální rok, update se provádí ručně na začátku roku|
 
 ***
 
