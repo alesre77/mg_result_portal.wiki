@@ -6,6 +6,14 @@ Popis: číselník rolí uživatelů
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
 |ROLE       | STRING(5)        | Y        | kod aplikační role, primární klíč, unikátní záznam|
 |ROLE_NAME  | STRING(30)       | Y        | název role|
+
+Seznam rolí systému
+
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ROLE       | STRING(5)        | Y        | kod aplikační role, primární klíč, unikátní záznam|
+|ROLE_NAME  | STRING(30)       | Y        | název role|
+
 ***
 
 ## C_REGION
