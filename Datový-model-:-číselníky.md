@@ -55,6 +55,6 @@ Seznam povrchů
 |Role     | Description      |
 |------------- |:-------------|
 |E     | Eternit       |
-|C  | Beton|
+|B  | Beton|
 |F|Filc|
 |MOS|Adventure|
