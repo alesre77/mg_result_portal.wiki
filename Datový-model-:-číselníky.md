@@ -13,7 +13,7 @@ Seznam rolí systému
 |Role     | Description      |
 |------------- |:-------------|
 |ADMIN     | Správce systému, přístup ke všem funkčnostem       |
-|APPROVER  | Schvalovatel - schvalování výsledkových listin dle regionu - CZ/CS/MJ/MS/C/M       |
+|STK  | Schvalovatel - schvalování výsledkových listin dle regionu - CZ/CS/MJ/MS/C/M       |
 
 ***
 
