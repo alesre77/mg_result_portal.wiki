@@ -39,3 +39,22 @@ Popis: číselník klubů pro potřeby registrace hráčů
 |NAME_SHORT | STRING(50)|Y| Zkrácený název pro potřeby výsledovky|
 |REGION|STRING(2)|Y|Kod oblasti |
 
+***
+
+
+## C_COURSE_TYPE
+Popis: číselník typů povrchu
+
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|CODE          | STRING(5)        | Y        | kod povrchu, primární klíč, unikátní identifikátor záznamu|
+|NAME        | STRING(20)        | Y        | Název povrchu|
+
+Seznam povrchů
+
+|Role     | Description      |
+|------------- |:-------------|
+|E     | Eternit       |
+|C  | Beton|
+|F|Filc|
+|MOS|Adventure|
