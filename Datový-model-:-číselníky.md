@@ -58,3 +58,26 @@ Seznam povrchů
 |B  | Beton|
 |F|Filc|
 |MOS|Adventure|
+
+***
+
+
+## C_TOURNAMENT_TYPE
+Popis: číselník typů turnajů
+
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ID          | NUMEBR        | Y        | primární klíč, unikátní identifikátor záznamu|
+|CODE        | STRING(5)        | Y        | kod turnaje|
+|NAME        | STRING(50)        | Y        | název typu turnaje|
+
+Seznam typů turnaje
+
+|ID     | CODE      |NAME |
+|------------- |:-------------|:-------------|
+|1     | OPEN       | Open |
+|2     | KP       | Krajský přebor |
+|3     | T       | Tour |
+|4     | PZ       | Přebor země |
+|5     | MCR       | Mistrovství ČR |
+|6     | KT       | Klubový turnaj |
