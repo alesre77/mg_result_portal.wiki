@@ -4,15 +4,16 @@ Popis datových struktur číselníků - dat které budou upravovány pouze př�
 Popis: číselník rolí uživatelů
 |Attribute     | Datatype      | Mandatory|Description                                     |
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
-|ROLE       | STRING(5)        | Y        | kod aplikační role, primární klíč, unikátní záznam|
+|ROLE       | STRING(10)        | Y        | kod aplikační role, primární klíč, unikátní záznam|
 |ROLE_NAME  | STRING(30)       | Y        | název role|
+|ROLE_REGION | STRING(5)       | N        | pro schvalovatele výsledovek platí rozsah dle regionu, viz číselník C_REGION |
 
 Seznam rolí systému
 
-|Attribute     | Datatype      | Mandatory|Description                                     |
-|------------- |:-------------:|:--------:|:-----------------------------------------------|
-|ROLE       | STRING(5)        | Y        | kod aplikační role, primární klíč, unikátní záznam|
-|ROLE_NAME  | STRING(30)       | Y        | název role|
+|Role     | Description      |
+|------------- |:-------------|
+|ADMIN     | Správce systému, přístup ke všem funkčnostem       |
+|APPROVER  | Schvalovatel - schvalování výsledkových listin dle regionu - CZ/CS/MJ/MS/C/M       |
 
 ***
 
