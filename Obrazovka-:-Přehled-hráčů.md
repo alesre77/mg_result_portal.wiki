@@ -19,6 +19,7 @@ Výsledek je možné řadit vzestupně/sestupně dle:
  - registrační číslo
  - Příjmení
  - Jméno
+ - Klub
 
 Pomocí aktivního linku hodnoty je možné přejít na obrazovku detail hráče:
  - registrační číslo
