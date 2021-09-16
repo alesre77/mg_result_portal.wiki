@@ -39,6 +39,7 @@ Popis: evidence turnajů
 |ID            | NUMBER        | Y        | primární klíč, unikátní identifikátor záznamu|
 |NAME      | STRING(255)    | Y        | název turnaje|
 |TOUR_TYPE_ID  | NUMBER   | Y        | typ turnaje, odkaz do číselníku typů turnaje - C_TOURNAMENT_TYPE|
+|TOUR_ORDER  | NUMBER   | N        | pořadové číslo typu turnaje v roce, určující pro OPEN, TOUR, GRAND PRIX. pro výpočet žebříčku|
 |DIRECTOR| STRING(50)|N| Příjmení a jméno ředitele turnaje|
 |HEAD_REFEREE| STRING(50)|N| Příjmení a jméno hlavního rozhodčího|
 |REFEREE| STRING(255)|N| Příjmení a jméno rozhodčích|
@@ -53,7 +54,3 @@ Popis: evidence hřišť(e) turnaje, vyjmenované dráhy
 |ID            | NUMBER        | Y        | primární klíč, unikátní identifikátor záznamu|
 |TOURNAMENT_ID | NUMBER        | Y        | odkaz na turnaj, jehož součástí je hřiště |
 |COURSE_TYPE_ID| NUMBER        | Y        | typ hřiště, odkaz do číselníku typů turnaje - C_COURSE_TYPE|
-
-|LAST_NAME| STRING(50)|Y| Příjmení uživatele|
-|FIRST_NAME| STRING(50)|Y| Křestní uživatele|
-|PLAYER_ID| NUMBER|N| Vazba na registrovaného hráče|
