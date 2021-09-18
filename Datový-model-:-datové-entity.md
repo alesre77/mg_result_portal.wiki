@@ -15,6 +15,10 @@ Popis: evidence celkové databáze hráčů.
 |CLUB_HOST|NUMBER|N|Klub hostování, reference do číselníku C_CLUB, FK_02_PLAYER|
 |ACTIVE_REG|STRING(1)|Y|Příznak Y/N, zda má hráč zaplacenou registraci ČMGS a je následně počítán do bodování turnaje apod.|
 |VT|STRING(1)|N|Výkonnostní třída platná pro aktuální rok, update se provádí ručně na začátku roku|
+|CREATED_BY| STRING(50)|Y| auditní údaj, záznam vytvořen kým|
+|CREATED_WHEN| DATETIME|Y| auditní údaj, záznam vytvořen kdy|
+|UPDATED_BY| STRING(50)|Y| auditní údaj, záznam upraven kým|
+|UPDATED_WHEN| DATETIME|Y| auditní údaj, záznam uprave kdy|
 
 ***
 
@@ -40,10 +44,16 @@ Popis: evidence turnajů
 |NAME      | STRING(255)    | Y        | název turnaje|
 |TOUR_TYPE_ID  | NUMBER   | Y        | typ turnaje, odkaz do číselníku typů turnaje - C_TOURNAMENT_TYPE|
 |TOUR_ORDER  | NUMBER   | N        | pořadové číslo typu turnaje v roce, určující pro OPEN, TOUR, GRAND PRIX. pro výpočet žebříčku|
+|ORGANIZER|STRING(255)|Y|Organizátor turnaje|
 |DIRECTOR| STRING(50)|N| Příjmení a jméno ředitele turnaje|
 |HEAD_REFEREE| STRING(50)|N| Příjmení a jméno hlavního rozhodčího|
 |REFEREE| STRING(255)|N| Příjmení a jméno rozhodčích|
 |JURY| STRING(255)|N| Příjmení a jméno členů jury|
+|STATUS| STRING(10)|Y| stav turnaje, NEW/RUNNING/FINISHED/APPROVED|
+|CREATED_BY| STRING(50)|Y| auditní údaj, záznam vytvořen kým|
+|CREATED_WHEN| DATETIME|Y| auditní údaj, záznam vytvořen kdy|
+|UPDATED_BY| STRING(50)|Y| auditní údaj, záznam upraven kým|
+|UPDATED_WHEN| DATETIME|Y| auditní údaj, záznam uprave kdy|
 
 ***
 
