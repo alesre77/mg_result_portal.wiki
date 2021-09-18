@@ -50,6 +50,8 @@ Popis: evidence turnajů
 |REFEREE| STRING(255)|N| Příjmení a jméno rozhodčích|
 |JURY| STRING(255)|N| Příjmení a jméno členů jury|
 |STATUS| STRING(10)|Y| stav turnaje, NEW/RUNNING/FINISHED/APPROVED|
+|DATE| DATE|Y| datum pořádání turnaje|
+|DATE_TO| DATE|N| datum konce turnaje, pořádání turnaje|
 |CREATED_BY| STRING(50)|Y| auditní údaj, záznam vytvořen kým|
 |CREATED_WHEN| DATETIME|Y| auditní údaj, záznam vytvořen kdy|
 |UPDATED_BY| STRING(50)|Y| auditní údaj, záznam upraven kým|
