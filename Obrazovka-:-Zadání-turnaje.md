@@ -3,8 +3,8 @@ Zadání nového turnaje (TOURNAMENT)
 
 Zadávané položky:
 * Název turnaje (TOURNAMENT.NAME) - povinné pole
-* Datum - povinné pole
-* Datum do - nepovinné pole, k vyplnění pro více denní turnaje
+* Datum (TOURNAMENT.DATE) - povinné pole
+* Datum do (TOURNAMENT.DATE_TO) - nepovinné pole, k vyplnění pro více denní turnaje
 * Typ turnaje (TOURNAMENT.TOUR_TYPE_ID) - povinné pole, výběr ze seznamu číselníku C_TOURNAMENT_TYPE
 * Pořadí turnaje (TOURNAMENT.TOUR_ORDER) - nepovinné pole, pro turnaje type OPEN, TOUR, GRAND PRIX důležité pro výpočet žebříčku
 * Ředitel (TOURNAMENT.DIRECTOR) - povinné pole
