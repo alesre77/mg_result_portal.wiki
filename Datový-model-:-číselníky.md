@@ -71,7 +71,7 @@ Popis: číselník typů turnajů
 |CODE        | STRING(5)        | Y        | kod turnaje|
 |NAME        | STRING(50)        | Y        | název typu turnaje|
 
-Seznam typů turnaje
+Seznam kategorií turnaje
 
 |ID     | CODE      |NAME |
 |------------- |:-------------|:-------------|
