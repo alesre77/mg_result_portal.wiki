@@ -42,7 +42,7 @@ Popis: evidence turnajů
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
 |ID            | NUMBER        | Y        | primární klíč, unikátní identifikátor záznamu|
 |NAME      | STRING(255)    | Y        | název turnaje|
-|TOUR_TYPE_ID  | NUMBER   | Y        | typ turnaje, odkaz do číselníku typů turnaje - C_TOURNAMENT_TYPE|
+|TOUR_TYPE_ID  | NUMBER   | Y        | typ turnaje, odkaz do číselníku kategorií turnaje - C_TOURNAMENT_CATEGORY|
 |TOUR_ORDER  | NUMBER   | N        | pořadové číslo typu turnaje v roce, určující pro OPEN, TOUR, GRAND PRIX. pro výpočet žebříčku|
 |ORGANIZER|STRING(255)|Y|Organizátor turnaje|
 |DIRECTOR| STRING(50)|N| Příjmení a jméno ředitele turnaje|
