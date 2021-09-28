@@ -62,14 +62,14 @@ Seznam povrchů
 ***
 
 
-## C_TOURNAMENT_TYPE
+## C_TOURNAMENT_CATEGORY
 Popis: číselník typů turnajů
 
 |Attribute     | Datatype      | Mandatory|Description                                     |
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
 |ID          | NUMEBR        | Y        | primární klíč, unikátní identifikátor záznamu|
-|CODE        | STRING(5)        | Y        | kod turnaje|
-|NAME        | STRING(50)        | Y        | název typu turnaje|
+|CODE        | STRING(5)        | Y        | kod kategorie turnaje|
+|NAME        | STRING(50)        | Y        | název kategorie turnaje|
 
 Seznam kategorií turnaje
 
