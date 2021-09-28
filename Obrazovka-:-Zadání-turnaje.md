@@ -12,4 +12,5 @@ Zadávané položky:
 * Ředitel (TOURNAMENT.DIRECTOR) - povinné pole
 * Vrchní rozhodčí (TOURNAMENT.HEAD_REFEREE) - povinné pole
 * Rozhodčí (TOURNAMENT.REFEREE) - nepovinné pole
-* Jury (OURNAMENT.JURY) - nepovinné pole, při read-only pohledu na turnaj je v této položce součet hodnot Ředitel+Vrchní rozhodčí+Jury
+* Jury (TOURNAMENT.JURY) - nepovinné pole, při read-only pohledu na turnaj je v této položce součet hodnot Ředitel+Vrchní rozhodčí+Jury
+* Typ turnaje (TOUR_PLAY_TYPE) - povinné pole, pro turnaje ČMGS krom MČR se jedná o turnaje "na rány", bude předvyplněno a nebude možné měnit. Pro MČR jsou předvybrané oba typy bez možnosti změny. Pro klubový turnaj bude možné vybrat alespoň jednu z obou možností. pokud budou vybrány obě možnosti, je turnaj na rány kvalifikací pro KO.
