@@ -79,5 +79,7 @@ Seznam kategorií turnaje
 |2     | KP       | Krajský přebor |
 |3     | T       | Tour |
 |4     | PZ       | Přebor země |
-|5     | MCR       | Mistrovství ČR |
-|6     | KT       | Klubový turnaj |
+|5     | GP       | Grand Prix |
+|6     | MCR       | Mistrovství ČR |
+|7     | JT       | Junior Trophy |
+|8     | KT       | Klubový turnaj |
