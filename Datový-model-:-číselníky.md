@@ -91,7 +91,7 @@ Popis: číselník typu turnajů - z pohledu způsobu vyhodnocování turnaje,
 
 |Attribute     | Datatype      | Mandatory|Description                                     |
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
-|ID          | NUMEBR          | Y        | primární klíč, unikátní identifikátor záznamu|
+|ID          | NUMEBR          | Y        | primární klíč, unikátní identifikátor záznamu.|
 |NAME        | STRING(50)      | Y        | název typu turnaje|
 
 Seznam kategorií turnaje
