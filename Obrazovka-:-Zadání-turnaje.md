@@ -2,9 +2,9 @@ Zadání nového turnaje (TOURNAMENT)
 
 Údaje jsou editovatelné pro přihlášené uživatele s rolí:
 
-Admin
-Pořadatel
-Schvalovatel - pouze schválení turnaje
+* Admin
+* Pořadatel
+* Schvalovatel - pouze schválení turnaje
 
 Zadání nového turnaje
 ![Zadani turnaje](https://github.com/alesre77/mg_result_portal/blob/master/doc/images/zalozeni_turnaje.png)
