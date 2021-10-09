@@ -60,6 +60,16 @@ Popis: evidence turnajů
 
 ***
 
+## TOUR_PLAY_TYPE
+Popis: vazba turnaje a hracího systému 
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ID            | NUMBER        | Y        | primární klíč, unikátní identifikátor záznamu|
+|TOURNAMENT_ID | NUMBER    | Y        | vazba na TOURNAMENT.ID|
+|TOUR_TYPE_ID  | NUMBER   | Y        | typ turnaje C_TOURNAMENT_TYPE|
+
+***
+
 ## TOURNAMENT_COURSE
 Popis: evidence hřišť(e) turnaje, vyjmenované dráhy 
 |Attribute     | Datatype      | Mandatory|Description                                     |
