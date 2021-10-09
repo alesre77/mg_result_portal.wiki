@@ -63,7 +63,7 @@ Seznam povrchů
 
 
 ## C_TOURNAMENT_CATEGORY
-Popis: číselník typů turnajů
+Popis: číselník kategorie turnajů
 
 |Attribute     | Datatype      | Mandatory|Description                                     |
 |------------- |:-------------:|:--------:|:-----------------------------------------------|
@@ -83,3 +83,20 @@ Seznam kategorií turnaje
 |6     | MCR       | Mistrovství ČR |
 |7     | JT       | Junior Trophy |
 |8     | KT       | Klubový turnaj |
+
+***
+
+## C_TOURNAMENT_TYPE
+Popis: číselník typu turnajů - z pohledu způsobu vyhodnocování turnaje, 
+
+|Attribute     | Datatype      | Mandatory|Description                                     |
+|------------- |:-------------:|:--------:|:-----------------------------------------------|
+|ID          | NUMEBR          | Y        | primární klíč, unikátní identifikátor záznamu|
+|NAME        | STRING(50)      | Y        | název typu turnaje|
+
+Seznam kategorií turnaje
+
+|ID     |NAME |
+|------------- |:-------------|
+|1     | na rány     | 
+|2     | na jamky    |
