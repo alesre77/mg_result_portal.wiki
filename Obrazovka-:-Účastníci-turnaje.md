@@ -5,3 +5,6 @@ Vložení a organizace hráčů turnaje (TOURNAMENT_PLAYER)
 Admin
 Pořadatel
 Schvalovatel - pouze schválení turnaje
+
+Účastníci turnaje
+![Účastníci turnaje](https://github.com/alesre77/mg_result_portal/blob/master/doc/images/ucastnici_turnaje.png)
