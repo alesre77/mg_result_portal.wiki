@@ -22,6 +22,8 @@ Zadávané položky:
 * Rozhodčí (TOURNAMENT.REFEREE) - nepovinné pole
 * Jury (TOURNAMENT.JURY) - nepovinné pole, při read-only pohledu na turnaj je v této položce součet hodnot Ředitel+Vrchní rozhodčí+Jury
 * Typ turnaje (TOUR_PLAY_TYPE) - povinné pole, pro turnaje ČMGS krom MČR se jedná o turnaje "na rány", bude předvyplněno a nebude možné měnit. Pro MČR jsou předvybrané oba typy bez možnosti změny. Pro klubový turnaj bude možné vybrat alespoň jednu z obou možností. pokud budou vybrány obě možnosti, je turnaj na rány kvalifikací pro KO. technický detail: pro vybraný typ turnaje vzniká záznam v tabulce TOUR_PLAY_TYPE
+* Týmové soutěže - nepovinné. Pomocí tlačítka Upravit je možné přidat týmové soutěže - jméno, týmy, způsob hodnocení
+* Účastníci - tlačítko pro přehled účastníků turnaje (hráčů), zařazení do kategorií, rozlosování apod.
 
 z obrazovky je možné přejít na zadání hřiště, pro turnaj kategorie MČR jsou zadávána 2 hřiště, povinně. pro ostatní turnaje se zadává pouze jedno hřiště, v tom případě bude zobrazeno pouze jedno tlačítko, bez označení pořadí hřiště. Otevírá se obrazovka: [Zadání hřiště](https://github.com/alesre77/mg_result_portal/wiki/Obrazovka-:-Zad%C3%A1n%C3%AD-h%C5%99i%C5%A1t%C4%9B)
 
